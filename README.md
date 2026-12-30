@@ -14,12 +14,6 @@ NCC is not open to new contributors, unless you contributed to similar Ne.app mo
 
 ## Getting Started
 
-### Quick Install (POSIX)
-
-```sh
-curl -fsSL http://install.nectar.nekernel.org | sh
-```
-
 ### Requirements
 
 - [Clang](https://clang.llvm.org/)
