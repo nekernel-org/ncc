@@ -42,3 +42,4 @@ Join Ne.app's User Group [discord](https://discord.gg/uD76Qweght) to chat with c
     &copy; 2023-2027 Amlal El Mahrouss and Ne.app. Licensed under the Apache 2.0 license.
   </sub>
 </div>
+
